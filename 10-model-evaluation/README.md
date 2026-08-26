@@ -1,0 +1,1 @@
+model evaluation is how you know if your model actually works or just memorized the training data. the bias-variance one is really important — it shows why a simple model can be better than a complex one.

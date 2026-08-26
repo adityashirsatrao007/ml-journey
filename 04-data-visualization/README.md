@@ -1,0 +1,1 @@
+visualization is how you actually understand data. started with matplotlib, then seaborn for statistical plots, then plotly for interactive stuff. the heatmap one is my favorite — shows correlations really nicely.
